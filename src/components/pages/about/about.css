@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.about-container{
+    width: 100%;
+    min-height: 100vh;
+    background: #f4f7fc;
+}
+
+/* Hero Section */
+
+.hero-section{
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #2563eb, #38bdf8);
+    color: white;
+}
+
+.hero-section h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-section p{
+    max-width: 700px;
+    margin: auto;
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+
+.about-content{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    padding: 60px 30px;
+}
+
+.cardA{
+    width: 350px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.cardA h2{
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.cardA p{
+    color: #555;
+    line-height: 1.7;
+}
+
+.cardA ul{
+    list-style: none;
+}
+
+.cardA ul li{
+    padding: 8px 0;
+    color: #444;
+}
+
+
+.stats-section{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 40px 20px 80px;
+}
+
+.stat-box{
+    width: 220px;
+    background: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.stat-box h3{
+    font-size: 2.5rem;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.stat-box p{
+    font-size: 1.1rem;
+    color: #555;
+}
+
